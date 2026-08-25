@@ -1,0 +1,14 @@
+C:\Users\Unip\Aula03.teste\obj\Debug\net10.0\Aula03.teste.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Unip\Aula03.teste\obj\Debug\net10.0\Aula03.teste.AssemblyInfoInputs.cache
+C:\Users\Unip\Aula03.teste\obj\Debug\net10.0\Aula03.teste.AssemblyInfo.cs
+C:\Users\Unip\Aula03.teste\obj\Debug\net10.0\Aula03.teste.csproj.CoreCompileInputs.cache
+C:\Users\Unip\Aula03.teste\bin\Debug\net10.0\Aula03.teste.exe
+C:\Users\Unip\Aula03.teste\bin\Debug\net10.0\Aula03.teste.deps.json
+C:\Users\Unip\Aula03.teste\bin\Debug\net10.0\Aula03.teste.runtimeconfig.json
+C:\Users\Unip\Aula03.teste\bin\Debug\net10.0\Aula03.teste.dll
+C:\Users\Unip\Aula03.teste\bin\Debug\net10.0\Aula03.teste.pdb
+C:\Users\Unip\Aula03.teste\obj\Debug\net10.0\Aula03.teste.dll
+C:\Users\Unip\Aula03.teste\obj\Debug\net10.0\refint\Aula03.teste.dll
+C:\Users\Unip\Aula03.teste\obj\Debug\net10.0\Aula03.teste.pdb
+C:\Users\Unip\Aula03.teste\obj\Debug\net10.0\Aula03.teste.genruntimeconfig.cache
+C:\Users\Unip\Aula03.teste\obj\Debug\net10.0\ref\Aula03.teste.dll

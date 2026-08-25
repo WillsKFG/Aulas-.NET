@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Aula01.primeiraApi/1.0.0": {
+        "runtime": {
+          "Aula01.primeiraApi.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Aula01.primeiraApi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
