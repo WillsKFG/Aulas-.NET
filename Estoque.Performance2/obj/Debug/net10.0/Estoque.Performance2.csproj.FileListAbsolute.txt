@@ -1,0 +1,4 @@
+C:\Users\Unip\Estoque.Performance2\obj\Debug\net10.0\Estoque.Performance2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Unip\Estoque.Performance2\obj\Debug\net10.0\Estoque.Performance2.AssemblyInfoInputs.cache
+C:\Users\Unip\Estoque.Performance2\obj\Debug\net10.0\Estoque.Performance2.AssemblyInfo.cs
+C:\Users\Unip\Estoque.Performance2\obj\Debug\net10.0\Estoque.Performance2.csproj.CoreCompileInputs.cache

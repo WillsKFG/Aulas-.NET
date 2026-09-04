@@ -1,0 +1,15 @@
+D:\Aula02.Dominio\bin\Debug\net10.0\Aula02.Dominio.exe
+D:\Aula02.Dominio\bin\Debug\net10.0\Aula02.Dominio.deps.json
+D:\Aula02.Dominio\bin\Debug\net10.0\Aula02.Dominio.runtimeconfig.json
+D:\Aula02.Dominio\bin\Debug\net10.0\Aula02.Dominio.dll
+D:\Aula02.Dominio\bin\Debug\net10.0\Aula02.Dominio.pdb
+D:\Aula02.Dominio\obj\Debug\net10.0\Aula02.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+D:\Aula02.Dominio\obj\Debug\net10.0\Aula02.Dominio.AssemblyInfoInputs.cache
+D:\Aula02.Dominio\obj\Debug\net10.0\Aula02.Dominio.AssemblyInfo.cs
+D:\Aula02.Dominio\obj\Debug\net10.0\Aula02.Dominio.csproj.CoreCompileInputs.cache
+D:\Aula02.Dominio\obj\Debug\net10.0\Aula02.Dominio.sourcelink.json
+D:\Aula02.Dominio\obj\Debug\net10.0\Aula02.Dominio.dll
+D:\Aula02.Dominio\obj\Debug\net10.0\refint\Aula02.Dominio.dll
+D:\Aula02.Dominio\obj\Debug\net10.0\Aula02.Dominio.pdb
+D:\Aula02.Dominio\obj\Debug\net10.0\Aula02.Dominio.genruntimeconfig.cache
+D:\Aula02.Dominio\obj\Debug\net10.0\ref\Aula02.Dominio.dll

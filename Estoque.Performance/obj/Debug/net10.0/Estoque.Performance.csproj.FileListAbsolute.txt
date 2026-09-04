@@ -1,0 +1,14 @@
+C:\Users\Unip\Estoque.Performance\obj\Debug\net10.0\Estoque.Performance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Unip\Estoque.Performance\obj\Debug\net10.0\Estoque.Performance.AssemblyInfoInputs.cache
+C:\Users\Unip\Estoque.Performance\obj\Debug\net10.0\Estoque.Performance.AssemblyInfo.cs
+C:\Users\Unip\Estoque.Performance\obj\Debug\net10.0\Estoque.Performance.csproj.CoreCompileInputs.cache
+C:\Users\Unip\Estoque.Performance\bin\Debug\net10.0\Estoque.Performance.exe
+C:\Users\Unip\Estoque.Performance\bin\Debug\net10.0\Estoque.Performance.deps.json
+C:\Users\Unip\Estoque.Performance\bin\Debug\net10.0\Estoque.Performance.runtimeconfig.json
+C:\Users\Unip\Estoque.Performance\bin\Debug\net10.0\Estoque.Performance.dll
+C:\Users\Unip\Estoque.Performance\bin\Debug\net10.0\Estoque.Performance.pdb
+C:\Users\Unip\Estoque.Performance\obj\Debug\net10.0\Estoque.Performance.dll
+C:\Users\Unip\Estoque.Performance\obj\Debug\net10.0\refint\Estoque.Performance.dll
+C:\Users\Unip\Estoque.Performance\obj\Debug\net10.0\Estoque.Performance.pdb
+C:\Users\Unip\Estoque.Performance\obj\Debug\net10.0\Estoque.Performance.genruntimeconfig.cache
+C:\Users\Unip\Estoque.Performance\obj\Debug\net10.0\ref\Estoque.Performance.dll
